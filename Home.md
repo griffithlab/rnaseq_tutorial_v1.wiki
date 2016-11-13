@@ -1,3 +1,5 @@
+##NOTE: You are on the archive version of this RNA-seq analysis tutorial. This version is maintained for consistency with the published materials (<a href="http://dx.doi.org/10.1371/journal.pcbi.1004393">Griffith et al. 2015. PLoS Comp Biol.</a>) and for past students wishing to review covered material. However, we strongly suggest that you visit the current version of this tutorial at www.rnaseq.wiki.
+
 ###Informatics for RNA-seq: A web resource for analysis on the cloud  
 ===================
 
