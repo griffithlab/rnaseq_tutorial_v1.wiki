@@ -1,5 +1,5 @@
 # rnaseq_tutorial_wiki
-The actual git repo with pull requests enabled, for the [rnaseq_tutorial wiki](https://github.com/griffithlab/rnaseq_tutorial/wiki)
+The actual git repo with pull requests enabled, for the [rnaseq_tutorial wiki](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki)
 
 [![Build Status](https://travis-ci.org/griffithlab/rnaseq_tutorial_wiki.svg?branch=master)](https://travis-ci.org/griffithlab/rnaseq_tutorial_wiki)
 

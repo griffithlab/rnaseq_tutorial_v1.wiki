@@ -80,7 +80,7 @@ Assignment: Using the approach above, trim the reads for both normal and tumor s
 
 * Hint: These files should have been downloaded to $RNA_HOME/practice/data/.
 
-Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial/wiki/Solutions#practical-exercise-4---trim)
+Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Solutions#practical-exercise-4---trim)
 
 ---
 
