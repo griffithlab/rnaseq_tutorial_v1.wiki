@@ -196,7 +196,7 @@ cd $RNA_HOME/tools/
 $RNA_HOME/tools/bedtools2/bin/bedtools
 ```
 
-Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial/wiki/Solutions#practical-exercise-1---software-installation)
+Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Solutions#practical-exercise-1---software-installation)
 
 ---
 
@@ -229,7 +229,7 @@ If you would like to learn more about how to use vi, try this tutorial/game: [VI
 NOTE: If you are worried your .bashrc is messed up you can redownload as follows:
 
 	#cd ~
-	#wget -N https://github.com/griffithlab/rnaseq_tutorial/wiki/config/.bashrc
+	#wget -N https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/config/.bashrc
 
 ## Installing tools from official ubuntu packages [OPTIONAL]
 Some useful tools are available as official ubuntu packages.  These can be installed using the linux package management system `apt`.  Most bioinformatic tools (especially the latest versions) are not available as official packages.  Nevertheless, here is how you would update your `apt` library, upgrade existing packages, and install an Ubuntu tool called `tree`.
