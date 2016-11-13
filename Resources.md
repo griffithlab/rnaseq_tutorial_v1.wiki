@@ -1,19 +1,19 @@
 #0-vii. Resources
 
 #### 1. Recommended Reading and RNA-seq Resources
-- [Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown](https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/TranscriptLevelExpression_Pertea_2016.pdf)
+- [Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/TranscriptLevelExpression_Pertea_2016.pdf)
 - [RNA-seqlopedia](http://rnaseq.uoregon.edu/) (Includes a very comprehensive review of library construction concepts)
 - [List of RNA-Seq bioinformatics tools](https://en.wiki2.org/wiki/List_of_RNA-Seq_bioinformatics_tools)
 - [RNA Sequencing and Analysis - 2015 review](http://cshprotocols.cshlp.org/content/early/2015/04/11/pdb.top084970.abstract)
 - [Comparative analysis of RNA sequencing methods](http://www.nature.com/nmeth/journal/v10/n7/full/nmeth.2483.html)
 - [RNA-seq Data: Challenges in and Recommendations for Experimental Design and Analysis](http://onlinelibrary.wiley.com/doi/10.1002/0471142905.hg1113s83/full)
 - [RNA Bioinformatics (a 25 chapter book)](http://link.springer.com/book/10.1007%2F978-1-4939-2291-8)
-- [Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/ExpressionAnalysis_Cufflinks_Trapnell_2012.pdf)
-- [Differential analysis of gene regulation at transcript resolution with RNA-seq] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/DifferentialExpressionAnalysis_CuffDiff2_Trapnell_2013.pdf)
-- [Methods to study splicing from high-throughput RNA sequencing data] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/SplicingAnalysisMethods_2014.pdf)
-- [Integrative Genomics Viewer (IGV): high-performance genomics data visualization and exploration] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/IGV_2012.pdf)
+- [Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/ExpressionAnalysis_Cufflinks_Trapnell_2012.pdf)
+- [Differential analysis of gene regulation at transcript resolution with RNA-seq] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/DifferentialExpressionAnalysis_CuffDiff2_Trapnell_2013.pdf)
+- [Methods to study splicing from high-throughput RNA sequencing data] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/SplicingAnalysisMethods_2014.pdf)
+- [Integrative Genomics Viewer (IGV): high-performance genomics data visualization and exploration] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/IGV_2012.pdf)
 - [A comprehensive assessment of RNA-seq accuracy, reproducibility and information content by the Sequencing Quality Control Consortium (SEQC)] (http://www.nature.com/nbt/journal/v32/n9/full/nbt.2957.html)
-- [ENCODE RNA-seq Standards](https://github.com/griffithlab/rnaseq_tutorial/wiki/ResourceFiles/ENCODE_RNA-seq_standards_v1.0.pdf)
+- [ENCODE RNA-seq Standards](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/ResourceFiles/ENCODE_RNA-seq_standards_v1.0.pdf)
 - [The RNA-seq blog - recent developments in RNA-seq technology and analysis](http://www.rna-seqblog.com/)
 - [Proportionality: A Valid Alternative to Correlation for Relative Data](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4361748/)
 - [NCBI Hackathons RNA Mapping Tutorial](https://github.com/NCBI-Hackathons/RNA_mapping/wiki)
@@ -33,7 +33,7 @@
 - [Vi tutorial and advanced features](http://www.yolinux.com/TUTORIALS/LinuxTutorialAdvanced_vi.html)
 
 #### 4. R Tutorials
-- [An R command cheat sheet](https://github.com/griffithlab/rnaseq_tutorial/wiki/Reading/R-short-refcard.pdf)
+- [An R command cheat sheet](https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/Reading/R-short-refcard.pdf)
 - [The official R intro manual](http://cran.r-project.org/doc/manuals/r-release/R-intro.html)
 - [Rseek, a search engine for R related questions](http://rseek.org/)
 - [A detailed BioStars thread describing resources for learning R](https://www.biostars.org/p/539/)
@@ -43,9 +43,9 @@
 - [Basic R Introduction](http://tryr.codeschool.com/)
 
 #### 5. Supplementary Materials Relating to the Hands On Tutorials of this Course
-- [Description of the ERCC spike-in controls used in the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial/wiki/ResourceFiles/ERCC.pdf)
-- [Description of the Human Brain Reference (HBR) sample used to generate the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial/wiki/ResourceFiles/HBR.pdf)
-- [Description of the Universal Human Reference (UHR) sample used to generate the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial/wiki/ResourceFiles/UHR.pdf)
+- [Description of the ERCC spike-in controls used in the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/ResourceFiles/ERCC.pdf)
+- [Description of the Human Brain Reference (HBR) sample used to generate the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/ResourceFiles/HBR.pdf)
+- [Description of the Universal Human Reference (UHR) sample used to generate the tutorial data] (https://github.com/griffithlab/rnaseq_tutorial_v1/wiki/ResourceFiles/UHR.pdf)
 
 #### 6. Resources to help find RNA-seq Data Sets
 - [GEO: The Gene Expression Omnibus](http://www.ncbi.nlm.nih.gov/geo/)
